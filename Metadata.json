@@ -1,9 +1,9 @@
 { 
  "name":"TetherUSD",
  "symbol":"USDT",
- "decimals":6,
- "image":"https://ibb.co/4nbyHJPP",
- "logoURI":"https://ibb.co/4nbyHJPP",
-}
+ "decimals":18,
+ "totalsupply":100000,
+ "logoURI":"https://ibb.co/4nbyHJPP"
+ }
 
- 
+
